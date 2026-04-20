@@ -1,0 +1,429 @@
+```html id="communityhtmlcode1"
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Community | PlantSphere</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="animations.css">
+<link rel="stylesheet" href="darkmode.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+
+font-family:'Poppins',sans-serif;
+
+background:
+linear-gradient(rgba(255,255,255,0.92),rgba(255,255,255,0.92)),
+url("https://images.unsplash.com/photo-1466692476868-aef1dfb1e735");
+
+background-size:cover;
+background-attachment:fixed;
+
+margin:0;
+
+}
+
+/* NAVBAR */
+
+nav{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+padding:20px 80px;
+
+background:white;
+
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+
+position:sticky;
+top:0;
+
+}
+
+nav ul{
+
+display:flex;
+gap:25px;
+list-style:none;
+
+}
+
+nav ul li a{
+
+text-decoration:none;
+color:#333;
+font-weight:500;
+
+}
+
+.logo{
+
+font-size:22px;
+color:#27ae60;
+font-weight:600;
+
+}
+
+.cart{
+
+background:#27ae60;
+color:white;
+
+padding:8px 15px;
+
+border-radius:20px;
+
+}
+
+/* SECTION */
+
+.section{
+
+padding:80px;
+
+}
+
+/* GRID */
+
+.grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+
+gap:35px;
+
+}
+
+/* POST CARD */
+
+.card{
+
+background:white;
+
+border-radius:12px;
+
+overflow:hidden;
+
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+
+transition:0.4s;
+
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+
+}
+
+.card img{
+
+width:100%;
+height:230px;
+
+object-fit:cover;
+
+}
+
+/* CONTENT */
+
+.card-content{
+
+padding:20px;
+
+}
+
+.card-content h3{
+
+color:#27ae60;
+
+}
+
+/* BUTTON */
+
+.btn{
+
+background:#27ae60;
+
+color:white;
+
+border:none;
+
+padding:10px 18px;
+
+border-radius:20px;
+
+cursor:pointer;
+
+margin-top:10px;
+
+}
+
+.btn:hover{
+
+background:#219150;
+
+}
+
+/* SOCIAL */
+
+.social{
+
+margin-top:10px;
+
+color:#555;
+
+font-size:14px;
+
+}
+
+/* FOOTER */
+
+footer{
+
+text-align:center;
+
+padding:30px;
+
+background:#111;
+
+color:white;
+
+margin-top:60px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+<div class="logo">PlantSphere</div>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+<li><a href="explore.html">Explore</a></li>
+<li><a href="plant-detail.html">Plants</a></li>
+<li><a href="stores.html">Stores</a></li>
+<li><a href="dashboard.html">Dashboard</a></li>
+<li><a href="community.html">Community</a></li>
+<li><a href="guide.html">Guide</a></li>
+<li><a href="blog.html">Blog</a></li>
+
+</ul>
+
+<div class="cart">
+🛒 Cart: <span id="cart-count">0</span>
+</div>
+
+</nav>
+
+<!-- COMMUNITY FEED -->
+
+<section class="section">
+
+<h1>Plant Community</h1>
+
+<p>See what plant lovers around the world are sharing 🌿</p>
+
+<br>
+
+<div class="grid">
+
+<!-- POST 1 -->
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6">
+
+<div class="card-content">
+
+<h3>Snake Plant Setup</h3>
+
+<p>User: GreenLover</p>
+
+<p>This snake plant has been growing beautifully for 2 years.</p>
+
+<div class="social">
+❤️ 210 Likes • 💬 34 Comments
+</div>
+
+<button class="btn" onclick="addToCart()">Add to Cart</button>
+
+</div>
+
+</div>
+
+
+<!-- POST 2 -->
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735">
+
+<div class="card-content">
+
+<h3>Monstera Corner</h3>
+
+<p>User: UrbanGardener</p>
+
+<p>My monstera is finally producing split leaves.</p>
+
+<div class="social">
+❤️ 180 Likes • 💬 26 Comments
+</div>
+
+<button class="btn" onclick="addToCart()">Add to Cart</button>
+
+</div>
+
+</div>
+
+
+<!-- POST 3 -->
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1587049352846-4a222e784d38">
+
+<div class="card-content">
+
+<h3>Peace Lily Bloom</h3>
+
+<p>User: NatureFan</p>
+
+<p>My peace lily just bloomed today!</p>
+
+<div class="social">
+❤️ 140 Likes • 💬 19 Comments
+</div>
+
+<button class="btn" onclick="addToCart()">Add to Cart</button>
+
+</div>
+
+</div>
+
+
+<!-- POST 4 -->
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1614594849809-dfedbc827105">
+
+<div class="card-content">
+
+<h3>Aloe Vera Growth</h3>
+
+<p>User: PlantDoctor</p>
+
+<p>Aloe vera thriving in direct sunlight.</p>
+
+<div class="social">
+❤️ 165 Likes • 💬 22 Comments
+</div>
+
+<button class="btn" onclick="addToCart()">Add to Cart</button>
+
+</div>
+
+</div>
+
+
+<!-- POST 5 -->
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb">
+
+<div class="card-content">
+
+<h3>Fiddle Leaf Fig</h3>
+
+<p>User: LeafLife</p>
+
+<p>New leaves coming this spring!</p>
+
+<div class="social">
+❤️ 198 Likes • 💬 31 Comments
+</div>
+
+<button class="btn" onclick="addToCart()">Add to Cart</button>
+
+</div>
+
+</div>
+
+
+<!-- POST 6 -->
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1598887142487-3c854d51a4b9">
+
+<div class="card-content">
+
+<h3>Spider Plant Babies</h3>
+
+<p>User: IndoorJungle</p>
+
+<p>My spider plant produced so many babies!</p>
+
+<div class="social">
+❤️ 154 Likes • 💬 20 Comments
+</div>
+
+<button class="btn" onclick="addToCart()">Add to Cart</button>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 PlantSphere — Plant Lovers Community 🌿</p>
+
+</footer>
+
+<script>
+
+let cartCount = 0;
+
+function addToCart(){
+
+cartCount++;
+
+document.getElementById("cart-count").innerText = cartCount;
+
+alert("Plant added to cart 🌿");
+
+}
+
+</script>
+
+</body>
+
+</html>
+```

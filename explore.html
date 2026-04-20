@@ -1,0 +1,375 @@
+```html id="zb7k0v"
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Explore Plants | PlantSphere</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="animations.css">
+<link rel="stylesheet" href="darkmode.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+/* PAGE BACKGROUND */
+
+body{
+
+background:
+linear-gradient(rgba(255,255,255,0.9),rgba(255,255,255,0.9)),
+url("https://images.unsplash.com/photo-1501004318641-b39e6451bec6");
+
+background-size:cover;
+background-attachment:fixed;
+
+}
+
+/* LAYOUT */
+
+.container{
+
+display:grid;
+
+grid-template-columns:250px 1fr;
+
+gap:40px;
+
+padding:120px 80px;
+
+}
+
+/* FILTERS */
+
+.filters{
+
+background:white;
+
+padding:25px;
+
+border-radius:12px;
+
+box-shadow:0 10px 20px rgba(0,0,0,0.1);
+
+height:fit-content;
+
+}
+
+.filters h3{
+
+margin-bottom:15px;
+color:#27ae60;
+
+}
+
+.filters label{
+display:block;
+margin:10px 0;
+}
+
+/* GRID */
+
+.plant-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+gap:30px;
+
+}
+
+/* CARD */
+
+.card{
+
+background:white;
+
+border-radius:12px;
+
+overflow:hidden;
+
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+
+transition:0.4s;
+
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card img{
+
+width:100%;
+height:220px;
+
+object-fit:cover;
+
+}
+
+.card-content{
+padding:20px;
+}
+
+.btn{
+
+background:#27ae60;
+
+color:white;
+
+border:none;
+
+padding:8px 16px;
+
+border-radius:20px;
+
+cursor:pointer;
+
+margin-top:10px;
+
+}
+
+/* CART */
+
+.cart-icon{
+
+background:#2ecc71;
+
+color:white;
+
+padding:8px 14px;
+
+border-radius:20px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+<div class="logo">PlantSphere</div>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+<li><a href="explore.html">Explore</a></li>
+<li><a href="plant-detail.html">Plants</a></li>
+<li><a href="stores.html">Stores</a></li>
+<li><a href="dashboard.html">Dashboard</a></li>
+<li><a href="community.html">Community</a></li>
+<li><a href="guide.html">Guide</a></li>
+<li><a href="blog.html">Blog</a></li>
+
+</ul>
+
+<div class="cart-icon">
+🛒 <span id="cart-count">0</span>
+</div>
+
+</nav>
+
+<!-- MAIN -->
+
+<div class="container">
+
+<!-- FILTER SECTION -->
+
+<div class="filters">
+
+<h3>Filters</h3>
+
+<label>☀️ Sunlight</label>
+<select>
+<option>Low</option>
+<option>Medium</option>
+<option>High</option>
+</select>
+
+<br><br>
+
+<label>💧 Water</label>
+<select>
+<option>Low</option>
+<option>Medium</option>
+<option>High</option>
+</select>
+
+<br><br>
+
+<label>⭐ Difficulty</label>
+<select>
+<option>Easy</option>
+<option>Moderate</option>
+<option>Hard</option>
+</select>
+
+</div>
+
+
+<!-- PLANT GRID -->
+
+<div class="plant-grid">
+
+
+<!-- PLANT 1 -->
+
+<div class="card card-hover">
+
+<img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735">
+
+<div class="card-content">
+
+<h3>Monstera</h3>
+
+<p>Tropical plant with beautiful split leaves.</p>
+
+<button class="btn" onclick="addToCart()">Add to Cart</button>
+
+</div>
+
+</div>
+
+
+<!-- PLANT 2 -->
+
+<div class="card card-hover">
+
+<img src="https://images.unsplash.com/photo-1587049352846-4a222e784d38">
+
+<div class="card-content">
+
+<h3>Peace Lily</h3>
+
+<p>Elegant flowering plant that purifies indoor air.</p>
+
+<button class="btn" onclick="addToCart()">Add to Cart</button>
+
+</div>
+
+</div>
+
+
+<!-- PLANT 3 -->
+
+<div class="card card-hover">
+
+<img src="https://images.unsplash.com/photo-1614594849809-dfedbc827105">
+
+<div class="card-content">
+
+<h3>Aloe Vera</h3>
+
+<p>Medicinal succulent with healing properties.</p>
+
+<button class="btn" onclick="addToCart()">Add to Cart</button>
+
+</div>
+
+</div>
+
+
+<!-- PLANT 4 -->
+
+<div class="card card-hover">
+
+<img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6">
+
+<div class="card-content">
+
+<h3>Snake Plant</h3>
+
+<p>Very easy indoor plant for beginners.</p>
+
+<button class="btn" onclick="addToCart()">Add to Cart</button>
+
+</div>
+
+</div>
+
+
+<!-- PLANT 5 -->
+
+<div class="card card-hover">
+
+<img src="https://images.unsplash.com/photo-1616628182504-7f49b81cbb7e">
+
+<div class="card-content">
+
+<h3>Rubber Plant</h3>
+
+<p>Large glossy leaves perfect for modern homes.</p>
+
+<button class="btn" onclick="addToCart()">Add to Cart</button>
+
+</div>
+
+</div>
+
+
+<!-- PLANT 6 -->
+
+<div class="card card-hover">
+
+<img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb">
+
+<div class="card-content">
+
+<h3>Fiddle Leaf Fig</h3>
+
+<p>Popular decorative plant with big violin leaves.</p>
+
+<button class="btn" onclick="addToCart()">Add to Cart</button>
+
+</div>
+
+</div>
+
+
+</div>
+
+</div>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>© 2026 PlantSphere — Explore Plants Worldwide 🌿</p>
+
+</footer>
+
+
+<!-- CART SCRIPT -->
+
+<script>
+
+let cartCount = 0;
+
+function addToCart(){
+
+cartCount++;
+
+document.getElementById("cart-count").innerText = cartCount;
+
+alert("Plant added to cart 🌿");
+
+}
+
+</script>
+
+</body>
+
+</html>
+```

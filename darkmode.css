@@ -1,0 +1,92 @@
+
+/* DARK MODE STYLES */
+
+body.dark-mode{
+background:#0f1a13;
+color:#e6f5ea;
+}
+
+/* NAVBAR */
+
+body.dark-mode nav{
+background:rgba(20,30,24,0.95);
+box-shadow:0 3px 10px rgba(0,0,0,0.6);
+}
+
+body.dark-mode nav ul li a{
+color:#e6f5ea;
+}
+
+body.dark-mode nav ul li a:hover{
+color:#2ecc71;
+}
+
+
+/* HERO SECTION */
+
+body.dark-mode .hero{
+background-blend-mode:darken;
+}
+
+
+/* CARDS */
+
+body.dark-mode .card{
+background:#1b2a22;
+color:#e6f5ea;
+box-shadow:0 10px 25px rgba(0,0,0,0.6);
+}
+
+body.dark-mode .card h3{
+color:#2ecc71;
+}
+
+
+/* SIDEBAR */
+
+body.dark-mode .sidebar{
+background:#1b2a22;
+color:#e6f5ea;
+}
+
+
+/* BUTTONS */
+
+body.dark-mode .btn{
+background:#2ecc71;
+color:#0f1a13;
+}
+
+body.dark-mode .btn:hover{
+background:#27ae60;
+}
+
+
+/* FOOTER */
+
+body.dark-mode footer{
+background:#0b1410;
+color:#cfe9d6;
+}
+
+
+/* SEARCH BAR */
+
+body.dark-mode input,
+body.dark-mode select{
+background:#1b2a22;
+color:#e6f5ea;
+border:1px solid #2ecc71;
+}
+
+
+/* SCROLLBAR */
+
+body.dark-mode::-webkit-scrollbar{
+width:8px;
+}
+
+body.dark-mode::-webkit-scrollbar-thumb{
+background:#2ecc71;
+border-radius:10px;
+}
